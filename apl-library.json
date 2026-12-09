@@ -1,20 +1,20 @@
 {
-  "name": "pystoi",
-  "package": "pystoi",
-  "version": "1.0.0",
-  "title": "مكتبة pystoi — مكتبة pystoi للغة APL للغة APL",
-  "description": "مكتبة pystoi للغة APL. كلمات عربية للغة APL تلف حزمة pystoi.",
-  "entry": "pystoi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pystoi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pystoi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pystoi"
+ "name": "pystoi",
+ "package": "pystoi",
+ "version": "1.0.0",
+ "title": "مكتبة pystoi للغة APL",
+ "description": "مكتبة pystoi للغة APL. كلمات عربية للغة APL تلف حزمة pystoi.",
+ "entry": "pystoi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pystoi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pystoi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pystoi"
 }
