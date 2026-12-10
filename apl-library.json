@@ -3,7 +3,7 @@
  "package": "pystoi",
  "version": "1.0.0",
  "title": "مكتبة pystoi للغة APL",
- "description": "مكتبة pystoi للغة APL. كلمات عربية للغة APL تلف حزمة pystoi.",
+ "description": "قياس وضوح الكلام بأسماء عربية: المؤشر والتحويلات.",
  "entry": "pystoi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
